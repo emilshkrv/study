@@ -1,6 +1,6 @@
 # study
 
-## My Project plan
+## My Super Project
 
 - Initialize the project repository
 - Add the main feature
